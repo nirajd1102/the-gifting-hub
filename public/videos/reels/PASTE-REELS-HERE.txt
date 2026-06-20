@@ -1,0 +1,28 @@
+PASTE YOUR 5 REEL VIDEOS HERE
+================================
+
+Folder path on your computer:
+
+  the gifting hub  →  public  →  videos  →  reels
+
+Full path:
+  c:\Users\Hp\Desktop\websites\the gifting hub\public\videos\reels
+
+
+Name your files EXACTLY like this:
+
+  reel-1.mp4
+  reel-2.mp4
+  reel-3.mp4
+  reel-4.mp4
+  reel-5.mp4
+
+Supported formats: .mp4  (best)  |  .webm  |  .mov
+
+How to get videos from Instagram:
+  1. Open the reel on Instagram
+  2. Save / download the video to your phone or PC
+  3. Rename to reel-1.mp4, reel-2.mp4, etc.
+  4. Copy all 5 files into this folder
+
+After pasting files, refresh the website — reels play directly, no Instagram link needed.

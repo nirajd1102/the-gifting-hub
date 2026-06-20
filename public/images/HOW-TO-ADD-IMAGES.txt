@@ -1,0 +1,21 @@
+DROP YOUR IMAGES HERE
+======================
+
+PRODUCT IMAGES  →  public/images/products/
+  Name each file using the Product ID from products.json
+  Example: TGH001.jpg, TGH002.png, TGH003.webp
+
+  Extra photos for the same product:
+  TGH001-2.jpg, TGH001-3.jpg
+
+CATEGORY IMAGES  →  public/images/categories/
+  Name each file using the Category ID from categories.json
+  Example: hampers-gifting.jpg, polaroids.png, bouquets.webp
+
+Supported formats: .jpg  .jpeg  .png  .webp
+
+INSTAGRAM REELS  →  src/data/instagram-reels.json
+  Paste each reel link like:
+  "reelUrl": "https://www.instagram.com/reel/ABC123xyz/"
+
+  The centered reel in the carousel will play automatically.

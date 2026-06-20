@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "The Gifting Hub Reel 1",
+    "video": "/videos/reels/reel-1.mp4"
+  },
+  {
+    "id": 2,
+    "title": "The Gifting Hub Reel 2",
+    "video": "/videos/reels/reel-2.mp4"
+  },
+  {
+    "id": 3,
+    "title": "The Gifting Hub Reel 3",
+    "video": "/videos/reels/reel-3.mp4"
+  },
+  {
+    "id": 4,
+    "title": "The Gifting Hub Reel 4",
+    "video": "/videos/reels/reel-4.mp4"
+  },
+  {
+    "id": 5,
+    "title": "The Gifting Hub Reel 5",
+    "video": "/videos/reels/reel-5.mp4"
+  }
+]

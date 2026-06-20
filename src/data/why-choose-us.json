@@ -1,0 +1,58 @@
+[
+  {
+    "id": "premium-quality",
+    "title": "Premium Quality",
+    "description": "Every hamper, frame, and bouquet is crafted with top-grade materials — from satin ribbons to premium packaging — so your gift feels luxurious the moment it's opened.",
+    "highlight": "100% handcrafted finish",
+    "icon": "sparkles"
+  },
+  {
+    "id": "customized-gifts",
+    "title": "Customized Gifts",
+    "description": "Add names, photos, messages, and personal touches to make each gift truly one-of-a-kind. We tailor every detail to match your story and your loved one's personality.",
+    "highlight": "Fully personalized",
+    "icon": "heart"
+  },
+  {
+    "id": "affordable-pricing",
+    "title": "Affordable Pricing",
+    "description": "Premium gifting doesn't have to break the bank. We offer beautiful, high-quality gifts at prices that make every celebration feel special without the stress.",
+    "highlight": "Best value gifting",
+    "icon": "tag"
+  },
+  {
+    "id": "fast-delivery",
+    "title": "Fast Delivery",
+    "description": "Order today and receive your gift quickly and safely. We pack with care and deliver on time so your surprises arrive exactly when they matter most.",
+    "highlight": "Quick & safe shipping",
+    "icon": "truck"
+  },
+  {
+    "id": "made-with-love",
+    "title": "Made With Love",
+    "description": "Behind every gift is passion, creativity, and attention to detail. We treat every order like it's for someone we love — because your moments deserve nothing less.",
+    "highlight": "Crafted with care",
+    "icon": "gift"
+  },
+  {
+    "id": "unique-designs",
+    "title": "Unique Designs",
+    "description": "From KitKat bouquets to custom frames and creative hampers — our designs are fresh, trendy, and exclusive. You won't find these creations anywhere else.",
+    "highlight": "Exclusive creations",
+    "icon": "palette"
+  },
+  {
+    "id": "customer-satisfaction",
+    "title": "Customer Satisfaction",
+    "description": "Your smile is our success. We go the extra mile with friendly support, easy WhatsApp ordering, and gifts that exceed expectations every single time.",
+    "highlight": "5-star experience",
+    "icon": "smile"
+  },
+  {
+    "id": "trusted-brand",
+    "title": "Trusted Brand",
+    "description": "Loved by thousands of happy customers across birthdays, anniversaries, and festivals. The Gifting Hub is a name people trust for memorable gifting.",
+    "highlight": "2500+ happy customers",
+    "icon": "shield"
+  }
+]

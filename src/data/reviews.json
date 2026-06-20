@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+    "rating": 5,
+    "review": "Absolutely loved the customized hamper! The attention to detail was incredible. My friend was so happy on her birthday. Will definitely order again!",
+    "verified": true
+  },
+  {
+    "id": 2,
+    "name": "Rahul Mehta",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+    "rating": 5,
+    "review": "The KitKat bouquet was a huge hit at our anniversary celebration. Beautiful packaging and fast delivery. The Gifting Hub is my go-to for special occasions.",
+    "verified": true
+  },
+  {
+    "id": 3,
+    "name": "Ananya Patel",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+    "rating": 5,
+    "review": "Ordered a custom necklace for my best friend and she cried happy tears! The quality is premium and the personalization was perfect. Highly recommend!",
+    "verified": true
+  },
+  {
+    "id": 4,
+    "name": "Vikram Singh",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",
+    "rating": 5,
+    "review": "Great experience from browsing to delivery. The polaroid frame set was beautifully crafted. WhatsApp ordering was super convenient too!",
+    "verified": true
+  },
+  {
+    "id": 5,
+    "name": "Sneha Reddy",
+    "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80",
+    "rating": 5,
+    "review": "The mini crochet bouquet is the cutest gift ever! So creative and well-made. The Gifting Hub truly creates memories through gifts.",
+    "verified": true
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "TGH001",
+    "name": "Luxury Birthday Hamper",
+    "category": "hampers-gifting",
+    "price": 2499,
+    "offerPrice": 1999,
+    "rating": 4.9,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH001.png"
+    ],
+    "description": "A premium birthday hamper filled with curated treats, candles, and personalized touches.",
+    "features": [
+      "Handcrafted packaging",
+      "Personalized greeting card",
+      "Premium quality items",
+      "Eco-friendly materials"
+    ]
+  },
+  {
+    "id": "TGH002",
+    "name": "Anniversary Love Hamper",
+    "category": "hampers-gifting",
+    "price": 3499,
+    "offerPrice": 2799,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800&q=80"
+    ],
+    "description": "Celebrate love with this elegant anniversary hamper featuring romantic keepsakes.",
+    "features": [
+      "Rose-scented candles",
+      "Couple photo frame",
+      "Artisan chocolates",
+      "Silk ribbon packaging"
+    ]
+  },
+  {
+    "id": "TGH003",
+    "name": "Friendship Celebration Box",
+    "category": "hampers-gifting",
+    "price": 1799,
+    "offerPrice": 1499,
+    "rating": 4.7,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "/images/products/TGH003.png"
+    ],
+    "description": "Perfect gift box to celebrate the bond of friendship with thoughtful surprises.",
+    "features": [
+      "Custom friendship bracelet",
+      "Snack assortment",
+      "Handwritten note",
+      "Reusable gift box"
+    ]
+  },
+  {
+    "id": "TGH004",
+    "name": "Vintage Polaroid Set",
+    "category": "polaroids",
+    "price": 899,
+    "offerPrice": 699,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH004.png"
+    ],
+    "description": "Beautiful polaroid prints with vintage filters to capture your precious memories.",
+    "features": [
+      "10 premium prints",
+      "Vintage filter options",
+      "Custom captions",
+      "Protective sleeve included"
+    ]
+  },
+  {
+    "id": "TGH005",
+    "name": "Memory Lane Polaroid Bundle",
+    "category": "polaroids",
+    "price": 1299,
+    "offerPrice": 999,
+    "rating": 4.9,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "/images/products/TGH005.png"
+    ],
+    "description": "A bundle of 20 polaroids with decorative clips and string for display.",
+    "features": [
+      "20 polaroid prints",
+      "Decorative clips",
+      "Display string",
+      "Gift-ready packaging"
+    ]
+  },
+  {
+    "id": "TGH006",
+    "name": "Classic A4 Photo Frame",
+    "category": "frames",
+    "price": 799,
+    "offerPrice": 599,
+    "rating": 4.6,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "/images/products/TGH006.png"
+    ],
+    "description": "Elegant A4 frame with premium wood finish for your cherished photographs.",
+    "features": [
+      "Premium wood finish",
+      "Glass front protection",
+      "Wall mount included",
+      "Multiple color options"
+    ]
+  },
+  {
+    "id": "TGH007",
+    "name": "Mini Polaroid Frame Set",
+    "category": "frames",
+    "price": 599,
+    "offerPrice": 449,
+    "rating": 4.7,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH007.png"
+    ],
+    "description": "Set of 3 mini frames perfect for displaying polaroid-sized photos.",
+    "features": [
+      "Set of 3 frames",
+      "Stand included",
+      "Pastel color options",
+      "Lightweight design"
+    ]
+  },
+  {
+    "id": "TGH008",
+    "name": "Guardian Bell Keychain",
+    "category": "accessories",
+    "price": 499,
+    "offerPrice": 399,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH008.png"
+    ],
+    "description": "A meaningful guardian bell keychain symbolizing protection and good luck.",
+    "features": [
+      "Sterling silver finish",
+      "Engraved message option",
+      "Durable key ring",
+      "Gift pouch included"
+    ]
+  },
+  {
+    "id": "TGH009",
+    "name": "Morse Code Necklace",
+    "category": "accessories",
+    "price": 899,
+    "offerPrice": 749,
+    "rating": 4.9,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH009.png"
+    ],
+    "description": "Secret message necklace encoded in beautiful morse code dots and dashes.",
+    "features": [
+      "Custom secret message",
+      "Hypoallergenic chain",
+      "Gift box included",
+      "Adjustable length"
+    ]
+  },
+  {
+    "id": "TGH010",
+    "name": "Custom Name Necklace",
+    "category": "accessories",
+    "price": 999,
+    "offerPrice": 849,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "/images/products/TGH010.png"
+    ],
+    "description": "Personalized name necklace crafted with elegant cursive lettering.",
+    "features": [
+      "Custom name engraving",
+      "Gold or silver finish",
+      "Delicate chain",
+      "Premium packaging"
+    ]
+  },
+  {
+    "id": "TGH011",
+    "name": "Engraved Eye Pendant",
+    "category": "accessories",
+    "price": 1199,
+    "offerPrice": 999,
+    "rating": 4.7,
+    "stock": "low-stock",
+    "trending": false,
+    "images": [
+      "/images/products/TGH011.png"
+    ],
+    "description": "Unique pendant featuring an engraved eye design with personal initials.",
+    "features": [
+      "Custom eye engraving",
+      "Sterling silver",
+      "Adjustable chain",
+      "Luxury gift box"
+    ]
+  },
+  {
+    "id": "TGH012",
+    "name": "KitKat Bouquet",
+    "category": "bouquets",
+    "price": 899,
+    "offerPrice": 749,
+    "rating": 4.9,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH012.png"
+    ],
+    "description": "Delicious KitKat bars arranged in a stunning bouquet presentation.",
+    "features": [
+      "15 KitKat bars",
+      "Decorative wrapping",
+      "Ribbon bow finish",
+      "Custom message card"
+    ]
+  },
+  {
+    "id": "TGH013",
+    "name": "Hot Wheels Bouquet",
+    "category": "bouquets",
+    "price": 1299,
+    "offerPrice": 1099,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH013.png"
+    ],
+    "description": "Creative bouquet featuring collectible Hot Wheels cars for car enthusiasts.",
+    "features": [
+      "5 Hot Wheels cars",
+      "Floral arrangement",
+      "Gift wrapping",
+      "Perfect for kids"
+    ]
+  },
+  {
+    "id": "TGH014",
+    "name": "Mini Crochet Bouquet",
+    "category": "bouquets",
+    "price": 1499,
+    "offerPrice": 1199,
+    "rating": 5.0,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH0014.png"
+    ],
+    "description": "Handmade crochet flowers that last forever \u2014 a gift that never wilts.",
+    "features": [
+      "Handmade crochet flowers",
+      "Never wilts",
+      "Pastel colors",
+      "Vase included"
+    ]
+  },
+  {
+    "id": "TGH015",
+    "name": "Personalized Leather Wallet",
+    "category": "customized-wallets",
+    "price": 999,
+    "offerPrice": 799,
+    "rating": 4.7,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&q=80"
+    ],
+    "description": "Premium leather wallet with custom name embossing for a personal touch.",
+    "features": [
+      "Genuine leather",
+      "Name embossing",
+      "Multiple card slots",
+      "Slim design"
+    ]
+  },
+  {
+    "id": "TGH016",
+    "name": "Custom Photo Wallet",
+    "category": "customized-wallets",
+    "price": 1199,
+    "offerPrice": 949,
+    "rating": 4.8,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "https://images.unsplash.com/photo-1606503825007-5a8873a0a2f1?w=800&q=80"
+    ],
+    "description": "Wallet with a hidden photo compartment for your special someone.",
+    "features": [
+      "Hidden photo slot",
+      "Premium leather",
+      "RFID protection",
+      "Gift packaging"
+    ]
+  },
+  {
+    "id": "TGH017",
+    "name": "Custom Name Phone Cover",
+    "category": "customized-phone-covers",
+    "price": 599,
+    "offerPrice": 449,
+    "rating": 4.6,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "/images/products/TGH017.png"
+    ],
+    "description": "Stylish phone cover with your name in elegant typography.",
+    "features": [
+      "All phone models",
+      "Shockproof material",
+      "Custom name print",
+      "Matte finish"
+    ]
+  },
+  {
+    "id": "TGH018",
+    "name": "Photo Collage Phone Cover",
+    "category": "customized-phone-covers",
+    "price": 699,
+    "offerPrice": 549,
+    "rating": 4.7,
+    "stock": "in-stock",
+    "trending": false,
+    "images": [
+      "https://images.unsplash.com/photo-1598327105662-897b1057a0ae?w=800&q=80"
+    ],
+    "description": "Phone cover featuring a beautiful collage of your favorite photos.",
+    "features": [
+      "Custom photo collage",
+      "UV printing",
+      "Slim profile",
+      "Scratch resistant"
+    ]
+  },
+  {
+    "id": "TGH019",
+    "name": "Festive Diwali Hamper",
+    "category": "hampers-gifting",
+    "price": 2999,
+    "offerPrice": 2499,
+    "rating": 4.9,
+    "stock": "in-stock",
+    "trending": true,
+    "images": [
+      "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=800&q=80"
+    ],
+    "description": "Celebrate Diwali with this luxurious festive hamper full of delights.",
+    "features": [
+      "Traditional sweets",
+      "Decorative diyas",
+      "Premium dry fruits",
+      "Festive packaging"
+    ]
+  },
+  {
+    "id": "TGH020",
+    "name": "Couple Polaroid Frame",
+    "category": "frames",
+    "price": 899,
+    "offerPrice": 699,
+    "rating": 4.8,
+    "stock": "out-of-stock",
+    "trending": false,
+    "images": [
+      "https://images.unsplash.com/photo-1522673607210-8b2a8a8a8a8a?w=800&q=80"
+    ],
+    "description": "Dual polaroid frame designed specially for couples' memories.",
+    "features": [
+      "Dual frame design",
+      "Heart-shaped cutout",
+      "Table stand",
+      "Gift ready"
+    ]
+  }
+]

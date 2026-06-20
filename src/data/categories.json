@@ -1,0 +1,54 @@
+[
+  {
+    "id": "hampers-gifting",
+    "name": "Hampers & Gifting",
+    "description": "Curated luxury hampers for every special occasion",
+    "image": "/images/categories/hampers-gifting.png",
+    "gradient": "from-pink-400 to-rose-300"
+  },
+  {
+    "id": "polaroids",
+    "name": "Polaroids",
+    "description": "Capture memories in beautiful polaroid prints",
+    "image": "/images/categories/polaroids.png",
+    "gradient": "from-rose-400 to-pink-300"
+  },
+  {
+    "id": "frames",
+    "name": "Frames",
+    "description": "Elegant frames to preserve your precious moments",
+    "image": "/images/categories/frames.png",
+    "gradient": "from-fuchsia-400 to-pink-300",
+    "subcategories": ["A4 Frames", "Mini Frames"]
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "description": "Unique personalized accessories with meaning",
+    "image": "/images/categories/accessories.png",
+    "gradient": "from-pink-500 to-rose-400",
+    "subcategories": ["Guardian Bell", "Morse Code Necklace", "Custom Necklace", "Engraved Eye Pendant"]
+  },
+  {
+    "id": "bouquets",
+    "name": "Bouquets",
+    "description": "Creative bouquets that surprise and delight",
+    "image": "/images/categories/bouquets.png",
+    "gradient": "from-rose-500 to-pink-400",
+    "subcategories": ["KitKat Bouquet", "Hot Wheels Bouquet", "Mini Crochet Bouquet"]
+  },
+  {
+    "id": "customized-wallets",
+    "name": "Customized Wallets",
+    "description": "Personalized wallets crafted with love",
+    "image": "/images/categories/wallets.png",
+    "gradient": "from-pink-400 to-fuchsia-300"
+  },
+  {
+    "id": "customized-phone-covers",
+    "name": "Customized Phone Covers",
+    "description": "Stylish phone covers made uniquely for you",
+    "image": "/images/categories/phone-covers.png",
+    "gradient": "from-rose-400 to-pink-300"
+  }
+]

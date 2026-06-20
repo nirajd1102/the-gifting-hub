@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Gift Hampers",
+    "subtitle": "Curated with love for every celebration",
+    "description": "Handpicked treats, chocolates & surprises packed beautifully for your loved ones",
+    "image": "/images/hero/gift-hampers-box.png",
+    "cta": "Shop Now",
+    "gradient": "from-[#FF5E9C]/15 via-[#F8C8DC]/25 to-[#FFD6E7]/35"
+  },
+  {
+    "id": 2,
+    "title": "Personalized Frames",
+    "subtitle": "Memories that last forever",
+    "description": "Custom photo frames with calendars, collages & heartfelt messages",
+    "image": "/images/hero/frames.png",
+    "cta": "Explore Collection",
+    "gradient": "from-[#FFD6E7]/35 via-[#F8C8DC]/25 to-[#FF5E9C]/15"
+  },
+  {
+    "id": 3,
+    "title": "Creative Bouquets",
+    "subtitle": "Gifts that bloom with creativity",
+    "description": "Unique KitKat bouquets & custom gift arrangements made with love",
+    "image": "/images/hero/gift-hampers-bouquet.png",
+    "cta": "Create Your Gift",
+    "gradient": "from-[#F8C8DC]/25 via-[#FFD6E7]/35 to-[#FF5E9C]/15"
+  }
+]
