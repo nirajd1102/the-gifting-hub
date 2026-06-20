@@ -8,6 +8,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronRight } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { scrollToSection } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 import heroSlides from "@/data/hero-slides.json";
 import type { HeroSlide } from "@/types";
 
@@ -104,7 +105,7 @@ export default function HeroSection() {
 
                     <div className="relative h-full w-full rounded-[1.75rem] overflow-hidden border-4 border-white shadow-2xl shadow-primary/20 bg-white">
                       <Image
-                        src={slide.image}
+                        src={assetPath(slide.image)}
                         alt={slide.title}
                         fill
                         className="object-cover"

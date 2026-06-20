@@ -14,6 +14,7 @@ import {
 import Button from "@/components/ui/Button";
 import { useCart } from "@/context/CartContext";
 import { formatPrice, calculateDiscount, shareProduct, cn } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 import type { Product } from "@/types";
 
 interface ProductCardProps {
@@ -81,7 +82,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
           <div className="absolute inset-0 animate-pulse bg-gradient-to-br from-accent/40 to-secondary/40" />
         )}
         <Image
-          src={product.images[0]}
+          src={assetPath(product.images[0])}
           alt={product.name}
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-110"

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins, Outfit } from "next/font/google";
 import { CartProvider } from "@/context/CartContext";
+import { assetPath } from "@/lib/assets";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -30,8 +31,8 @@ export const metadata: Metadata = {
     "premium gifting",
   ],
   icons: {
-    icon: "/logo.png?v=2",
-    apple: "/logo.png?v=2",
+    icon: assetPath("/logo.png?v=2"),
+    apple: assetPath("/logo.png?v=2"),
   },
 };
 

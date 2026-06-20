@@ -6,6 +6,7 @@ import { X, Plus, Minus, Trash2, ShoppingBag } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { useCart } from "@/context/CartContext";
 import { formatPrice } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 
 export default function CartDrawer() {
   const {
@@ -77,7 +78,7 @@ export default function CartDrawer() {
                     >
                       <div className="relative h-20 w-20 rounded-xl overflow-hidden shrink-0">
                         <Image
-                          src={item.product.images[0]}
+                          src={assetPath(item.product.images[0])}
                           alt={item.product.name}
                           fill
                           className="object-cover"

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { scrollToSection } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 import categories from "@/data/categories.json";
 import type { Category } from "@/types";
 
@@ -30,7 +31,7 @@ export default function CategorySection() {
             >
               <div className="relative h-32 sm:h-40 md:h-48 overflow-hidden">
                 <Image
-                  src={category.image}
+                  src={assetPath(category.image)}
                   alt={category.name}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-110"

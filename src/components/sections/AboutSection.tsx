@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Heart, Target, Eye } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import { assetPath } from "@/lib/assets";
 import { useCounter } from "@/hooks/useScrollReveal";
 
 const stats = [
@@ -33,7 +34,7 @@ export default function AboutSection() {
           >
             <div className="relative h-80 md:h-[500px] rounded-3xl overflow-hidden shadow-2xl shadow-primary/10 border-4 border-white">
               <Image
-                src="/images/about/storefront.png"
+                src={assetPath("/images/about/storefront.png")}
                 alt="The Gifting Hub storefront - Dombivli West, Kopargaon"
                 fill
                 className="object-cover object-top"

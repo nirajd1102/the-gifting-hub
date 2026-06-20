@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 
 interface LogoProps {
   size?: "sm" | "md" | "lg" | "xl";
@@ -35,7 +36,7 @@ export default function Logo({
       style={{ width: dimension, height: dimension }}
     >
       <Image
-        src="/logo.png?v=2"
+        src={assetPath("/logo.png?v=2")}
         alt="The Gifting Hub"
         fill
         unoptimized

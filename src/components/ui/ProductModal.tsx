@@ -6,6 +6,7 @@ import { X, Star, ShoppingBag, Zap, Share2, Check } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { useCart } from "@/context/CartContext";
 import { formatPrice, calculateDiscount, shareProduct } from "@/lib/utils";
+import { assetPath } from "@/lib/assets";
 import categories from "@/data/categories.json";
 
 export default function ProductModal() {
@@ -46,7 +47,7 @@ export default function ProductModal() {
             {/* Image */}
             <div className="relative h-64 md:h-full min-h-[300px] bg-accent/20">
               <Image
-                src={product.images[0]}
+                src={assetPath(product.images[0])}
                 alt={product.name}
                 fill
                 className="object-cover rounded-t-3xl md:rounded-l-3xl md:rounded-tr-none"

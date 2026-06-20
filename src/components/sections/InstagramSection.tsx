@@ -11,6 +11,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 import reels from "@/data/instagram-reels.json";
 import business from "@/data/business.json";
+import { assetPath } from "@/lib/assets";
 import type { InstagramReel } from "@/types";
 
 import "swiper/css";
@@ -118,7 +119,7 @@ function ReelPlayer({
 
       <video
         ref={videoRef}
-        src={reel.video}
+        src={assetPath(reel.video)}
         playsInline
         loop
         muted={isMuted}
